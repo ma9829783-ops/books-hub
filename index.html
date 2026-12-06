@@ -12,18 +12,22 @@ body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic",sans-serif;backgr
 header{padding:48px 20px 28px;text-align:center}
 h1{margin:0 0 8px;font-size:2rem}
 .sub{color:var(--muted);margin:0}
-main{max-width:1000px;margin:0 auto;padding:0 20px 60px}
-section{margin-top:40px}
-h2{font-size:1.35rem;border-bottom:2px solid var(--line);padding-bottom:8px;margin-bottom:18px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
-.card h3{margin:0 0 4px;font-size:1.05rem}
-.card p{margin:0;color:var(--muted);font-size:.9rem}
-.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:36px 0 0}
+main{max-width:1080px;margin:0 auto;padding:0 20px 60px}
+section{margin-top:44px}
+h2{font-size:1.35rem;border-bottom:2px solid var(--line);padding-bottom:8px;margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;text-decoration:none;color:inherit;height:100%}
+.cover{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:8px;background:#efe9df;display:block}
+.card h3{margin:10px 0 2px;font-size:1rem;line-height:1.4}
+.card p{margin:0;color:var(--muted);font-size:.85rem}
+.more{margin-top:auto;padding-top:10px;color:var(--accent);font-weight:600;font-size:.85rem}
+.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:40px 0 0}
 .btn{display:inline-block;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:600}
 .btn.primary{background:var(--accent);color:#fff}
 .btn.ghost{border:1.5px solid var(--accent);color:var(--accent)}
-footer{text-align:center;color:var(--muted);font-size:.85rem;padding:28px 20px 48px}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -33,49 +37,108 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:28px 20px 4
 </header>
 <main>
   <section>
-    <h2>كتب تلوين — أطفال ولاد (٥–٨)</h2>
+    <h2>باندلات — أوفر</h2>
     <div class="grid">
-      <div class="card"><h3>Silly Surprises</h3><p>٢٤ رسمة · ٥–٨ سنوات</p></div>
-      <div class="card"><h3>Wild Wheels Workshop</h3><p>٢٤ رسمة · ٥–٨ سنوات</p></div>
+      <a class="card" href="https://maverick5600.gumroad.com/l/kids-coloring-bundle-wild-wheels-dream-garden" target="_blank" rel="noopener">
+        <img class="cover" src="https://public-files.gumroad.com/ehngblbrmjsxlakglanjj2lhj8zi" alt="باندل تلوين ولاد" loading="lazy" width="600" height="900">
+        <h3>باندل تلوين ولاد</h3>
+        <p>كتابين · ٤٨ رسمة · ٥–٨ سنة</p>
+        <span class="more">شوف التفاصيل</span>
+      </a>
+      <a class="card" href="https://maverick5600.gumroad.com/l/girls-coloring-bundle" target="_blank" rel="noopener">
+        <img class="cover" src="https://public-files.gumroad.com/yom4ec8d73c2pjd7mjfocz2jthqn" alt="باندل تلوين بنات" loading="lazy" width="600" height="900">
+        <h3>باندل تلوين بنات</h3>
+        <p>كتابين · ٤٨ رسمة · ٥–١٢ سنة</p>
+        <span class="more">شوف التفاصيل</span>
+      </a>
+      <a class="card" href="https://maverick5600.gumroad.com/l/boys-coloring-bundle" target="_blank" rel="noopener">
+        <img class="cover" src="https://public-files.gumroad.com/pdhy6z7lfsxh7y0brn8s3j8fh06u" alt="باندل تلوين أولاد" loading="lazy" width="600" height="900">
+        <h3>باندل تلوين أولاد</h3>
+        <p>كتابين · ٤٨ رسمة · ٨–١٢ سنة</p>
+        <span class="more">شوف التفاصيل</span>
+      </a>
     </div>
   </section>
   <section>
-    <h2>كتب تلوين — أطفال بنات (٥–٨)</h2>
+    <h2>كتب تلوين — أطفال</h2>
     <div class="grid">
-      <div class="card"><h3>Cute Surprises</h3><p>٢٤ رسمة · ٥–٨ سنوات</p></div>
-      <div class="card"><h3>Dream Garden Friends</h3><p>٢٤ رسمة · ٥–٨ سنوات</p></div>
-    </div>
-  </section>
-  <section>
-    <h2>كتب تلوين — أطفال ٨–١٢</h2>
-    <div class="grid">
-      <div class="card"><h3>Pattern Play</h3><p>٢٤ رسمة · ٨–١٢ سنة</p></div>
-      <div class="card"><h3>Little Makers</h3><p>٢٤ رسمة · ٨–١٢ سنة</p></div>
-      <div class="card"><h3>Little Wonders</h3><p>٢٤ رسمة · حيوانات هندسية · ٨–١٢ سنة</p></div>
+      <a class="card" href="https://maverick5600.gumroad.com/l/kids-coloring-bundle-wild-wheels-dream-garden" target="_blank" rel="noopener">
+        <img class="cover" src="https://public-files.gumroad.com/e6yks4hrfy16bmdwblvw8kpdug0r" alt="Wild Wheels Workshop" loading="lazy" width="600" height="900">
+        <h3>Wild Wheels Workshop</h3>
+        <p>٢٤ رسمة · ٥–٨ سنين</p>
+        <span class="more">شوف التفاصيل</span>
+      </a>
+      <a class="card" href="https://maverick5600.gumroad.com/l/girls-coloring-bundle" target="_blank" rel="noopener">
+        <img class="cover" src="https://public-files.gumroad.com/zok4a9u4ko3mrzq7ayx3iwql0l2d" alt="Dream Garden Friends" loading="lazy" width="600" height="900">
+        <h3>Dream Garden Friends</h3>
+        <p>٢٤ رسمة · ٥–٨ سنين</p>
+        <span class="more">شوف التفاصيل</span>
+      </a>
+      <a class="card" href="https://maverick5600.gumroad.com/l/boys-coloring-bundle" target="_blank" rel="noopener">
+        <img class="cover" src="https://public-files.gumroad.com/8oqa8sx1ag91gem0swvk7fged2rg" alt="Little Makers" loading="lazy" width="600" height="900">
+        <h3>Little Makers</h3>
+        <p>٢٤ رسمة · ٨–١٢ سنة</p>
+        <span class="more">شوف التفاصيل</span>
+      </a>
+      <a class="card" href="https://maverick5600.gumroad.com/l/girls-coloring-bundle" target="_blank" rel="noopener">
+        <img class="cover" src="https://public-files.gumroad.com/zi2ltifbcmctkc5v5dia4dx61jbf" alt="Pattern Play" loading="lazy" width="600" height="900">
+        <h3>Pattern Play</h3>
+        <p>٢٤ رسمة · ٨–١٢ سنة</p>
+        <span class="more">شوف التفاصيل</span>
+      </a>
+      <a class="card" href="https://maverick5600.gumroad.com/l/little-wonders" target="_blank" rel="noopener">
+        <img class="cover" src="https://public-files.gumroad.com/oa05g22f1t1k9ecp7dm0sepmr8ef" alt="Little Wonders" loading="lazy" width="600" height="900">
+        <h3>Little Wonders</h3>
+        <p>٢٤ رسمة · ٨–١٢ سنة</p>
+        <span class="more">شوف التفاصيل</span>
+      </a>
     </div>
   </section>
   <section>
     <h2>كتب تلوين — كبار</h2>
     <div class="grid">
-      <div class="card"><h3>Beyond the Garden Gate</h3><p>٢٤ رسمة · كبار</p></div>
-      <div class="card"><h3>The Gentle Hours</h3><p>٣٠ رسمة · كبار</p></div>
-      <div class="card"><h3>Gearwork Journeys</h3><p>٢٤ رسمة · كبار</p></div>
+      <a class="card" href="https://maverick5600.gumroad.com/l/gentle-hours-coloring-book" target="_blank" rel="noopener">
+        <img class="cover" src="https://public-files.gumroad.com/3eq04h9x3ha2rguko9dz44ri2ioq" alt="The Gentle Hours" loading="lazy" width="600" height="900">
+        <h3>The Gentle Hours</h3>
+        <p>٣٠ رسمة · كبار</p>
+        <span class="more">شوف التفاصيل</span>
+      </a>
     </div>
   </section>
   <section>
     <h2>روايات</h2>
     <div class="grid">
-      <div class="card"><h3>الملك الصغير — أحمس الأول</h3><p>رواية تاريخية · ٨٤ فصلًا</p></div>
-      <div class="card"><h3>حمولة الفجر</h3><p>رواية · ٤٠ فصلًا</p></div>
+      <a class="card" href="https://maverick5600.gumroad.com/l/hujrat-almalik" target="_blank" rel="noopener">
+        <img class="cover" src="https://public-files.gumroad.com/7cq8lktknvpibaoitzpdb4v5bx2u" alt="حجرة الملك" loading="lazy" width="600" height="900">
+        <h3>حجرة الملك</h3>
+        <p>رواية · ٩٣ صفحة</p>
+        <span class="more">شوف التفاصيل</span>
+      </a>
+      <a class="card" href="https://maverick5600.gumroad.com/l/laylat-ikhtafa-al-malik" target="_blank" rel="noopener">
+        <img class="cover" src="https://public-files.gumroad.com/h30zlpn17k2728own4ak8ktqtfpu" alt="الليلة التي اختفى فيها الملك" loading="lazy" width="600" height="900">
+        <h3>الليلة التي اختفى فيها الملك</h3>
+        <p>رواية</p>
+        <span class="more">شوف التفاصيل</span>
+      </a>
+      <a class="card" href="https://maverick5600.gumroad.com/l/hamoulat-alfajr" target="_blank" rel="noopener">
+        <img class="cover" src="https://public-files.gumroad.com/0yn0w7edm6t8m19ami95ixh7r9kd" alt="حمولة الفجر" loading="lazy" width="600" height="900">
+        <h3>حمولة الفجر</h3>
+        <p>رواية</p>
+        <span class="more">شوف التفاصيل</span>
+      </a>
+      <a class="card" href="https://maverick5600.gumroad.com/l/ahmose-almalik-alsaghir" target="_blank" rel="noopener">
+        <img class="cover" src="https://public-files.gumroad.com/wvy04myewqdc3o00quox3cfjvof3" alt="الملك الصغير — أحمس الأول" loading="lazy" width="600" height="900">
+        <h3>الملك الصغير — أحمس الأول</h3>
+        <p>رواية تاريخية</p>
+        <span class="more">شوف التفاصيل</span>
+      </a>
     </div>
   </section>
   <div class="cta">
-    <a class="btn primary" href="https://maverick5600.gumroad.com/" target="_blank" rel="noopener">تسوّق على Gumroad</a>
-    <a class="btn ghost" href="https://maverickprintables.irevault.com/" target="_blank" rel="noopener">تسوّق على Irevault</a>
+    <a class="btn primary" href="https://maverick5600.gumroad.com/" target="_blank" rel="noopener">المتجر على Gumroad</a>
+    <a class="btn ghost" href="https://maverickprintables.irevault.com/" target="_blank" rel="noopener">المتجر الثاني</a>
   </div>
 </main>
-<footer>
-  © محمد الهادي محمد نجيب — Maverick Printables. جميع الحقوق محفوظة.
-</footer>
+<footer>© Maverick Printables</footer>
 </body>
 </html>
